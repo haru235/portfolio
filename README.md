@@ -2,7 +2,7 @@
 
 My personal portfolio site: about me, experience, projects and a contact form.
 
-**Live site:** https://nextjs-portfolio-mu-swart.vercel.app
+**Live site:** https://portfolio-haru235s-projects.vercel.app
 
 ## Tech stack
 

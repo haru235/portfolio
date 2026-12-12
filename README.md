@@ -1,30 +1,34 @@
-# Portfolio Website
+# Haru Sakai: Portfolio
 
-This is a portfolio website built with Next.js and Tailwind CSS. It showcases your skills, projects, and achievements in an elegant and responsive design.
+My personal portfolio site: about me, experience, projects and a contact form.
 
-## Installation
+**Live site:** https://nextjs-portfolio-mu-swart.vercel.app
 
-1. Clone the repository: `git clone https://github.com/judygab/nextjs-portfolio.git`
-2. Navigate to the project directory: `cd portfolio-website`
-3. Install the dependencies: `npm install`
+## Tech stack
 
-## Usage
+- [Next.js](https://nextjs.org/) and React
+- [Tailwind CSS](https://tailwindcss.com/)
+- [Framer Motion](https://www.framer.com/motion/) for animations
+- [Resend](https://resend.com/) for the contact form
+- Deployed on [Vercel](https://vercel.com/)
 
-1. Start the development server: `npm run dev`
-2. Open your browser and visit `http://localhost:3000` to view the website.
+## Run locally
 
-## Dependencies
+```bash
+git clone https://github.com/haru235/portfolio.git
+cd portfolio
+npm install
+npm run dev
+```
 
-The following dependencies are required for this project:
+Then open http://localhost:3000.
 
-- Next.js: A React framework for server-side rendering and static site generation.
-- Tailwind CSS: A highly customizable CSS framework.
-- React: A JavaScript library for building user interfaces.
-- React Icons: A collection of popular icons for React projects.
-- TypeScript: A typed superset of JavaScript that compiles to plain JavaScript.
-- Resend: Resend is the email API for developers.
+The contact form needs `RESEND_API_KEY`, `FROM_EMAIL` and `MY_EMAIL` environment variables in `.env.local`.
+
+## Credits
+
+Based on the [nextjs-portfolio](https://github.com/judygab/nextjs-portfolio) template by [judygab](https://github.com/judygab), customized with my own content and updates.
 
 ## License
 
-This project is licensed under the [MIT License](https://opensource.org/licenses/MIT). Feel free to use, modify, and distribute the code as per the terms of the license.
-
+[MIT](LICENSE)

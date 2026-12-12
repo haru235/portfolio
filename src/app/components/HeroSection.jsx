@@ -24,9 +24,9 @@ const HeroSection = () => {
               sequence={[
                 "Haru Sakai",
                 2000,
-                "Mobile Dev",
+                "Full Stack Dev",
                 2000,
-                "AI Engineer",
+                ".NET Developer",
                 2000,
               ]}
               wrapper="span"
@@ -35,7 +35,7 @@ const HeroSection = () => {
             />
           </h1>
           <p className="text-[#ADB7BE] text-base sm:text-lg mb-6 lg:text-xl">
-            Recent computer science graduate & Headstarter AI Fellow
+            Full stack .NET developer at The Genesis Group · C# & TypeScript
           </p>
           <div>
             <Link

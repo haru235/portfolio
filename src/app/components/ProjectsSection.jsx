@@ -8,16 +8,16 @@ const projectsData = [
   {
     id: 1,
     title: "React Portfolio Website",
-    description: "A portfolio website built with Next.js and Tailwind CSS where I showcase my skills, projects, and schievements",
+    description: "A portfolio website built with Next.js and Tailwind CSS where I showcase my skills, projects, and achievements",
     image: "/images/projects/1.png",
     tag: ["All", "Web"],
     gitUrl: "https://github.com/haru235/portfolio",
-    previewUrl: "#",
+    previewUrl: "/",
   },
   {
     id: 2,
     title: "Interior Design Game",
-    description: "Mobile game developed for psychology department's research study, featuring challenge scenarios with inaccurate transactions and messages",
+    description: "Mobile game developed for psychology department's research study, featuring challenge scenarios with inaccurate transactions and messages. (University research project; code is private.)",
     image: "/images/projects/2.png",
     tag: ["All", "Mobile"],
     gitUrl: "/",
@@ -61,11 +61,11 @@ const projectsData = [
   },
   {
     id: 7,
-    title: "Flashcard Saas",
+    title: "Flashcard SaaS",
     description: "An AI-powered study tool that generates flashcards based on any text input, whether it's general subject matter or specific study material.",
     image: "/images/projects/7.png",
     tag: ["All", "Web"],
-    gitUrl: "https://github.com/haru235/flashcard-sass",
+    gitUrl: "https://github.com/haru235/flashcard-saas",
     previewUrl: "https://flashcard-saas-psi.vercel.app",
   },
 ];

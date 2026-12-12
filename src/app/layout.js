@@ -6,7 +6,7 @@ const inter = Inter({ subsets: ["latin"] });
 
 export const metadata = {
   title: "Haru Sakai",
-  description: "My portfolio page",
+  description: "Haru Sakai, full stack .NET developer (C# & TypeScript). Projects, experience and contact.",
 };
 
 export default function RootLayout({ children }) {

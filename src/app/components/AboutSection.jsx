@@ -9,9 +9,12 @@ const TAB_DATA = [
     id: "skills",
     content: (
       <ul className="list-disc pl-2">
-        <li>Programming Languages: C++, Java, Dart, HTML, CSS, Python, SQL, JavaScript</li>
-        <li>Frameworks: Flutter, Firebase, React, Next.js</li>
-        <li>Tools: Visual Studio, XCode, Eclipse, GitHub, Microsoft 365, Blender, Unreal Engine, Vercel, OpenAI</li>
+        <li>Programming Languages: C#, TypeScript, JavaScript, SQL, Python, Dart, C++, Java, HTML, CSS/SCSS</li>
+        <li>Backend: .NET, ASP.NET Core (MVC, Razor, Web API), Entity Framework Core, SQL Server, Firebase</li>
+        <li>Frontend: Web Components, Bootstrap, React, Next.js, Flutter, Webpack</li>
+        <li>Cloud &amp; DevOps: Azure (Functions, Application Insights), Azure DevOps, Vercel</li>
+        <li>Testing: NUnit, Karma, Selenium, SpecFlow</li>
+        <li>Tools: Visual Studio, ReSharper, Git/GitHub, Xcode, OpenAI</li>
         <li>Languages: Japanese (native), English (fluent)</li>
       </ul>
     ),
@@ -45,6 +48,21 @@ const TAB_DATA = [
     id: "experiences",
     content: (
       <div className="pl-2">
+        <p>Full Stack .NET Developer | September 2024 - Present</p>
+        <ul className="list-disc pl-6">
+          <li>
+            The Genesis Group, Tyler, TX
+          </li>
+          <li>Develop eBONDS, a secure, paperless platform that connects jails
+            and bail bond agents, from bond application to inmate release
+          </li>
+          <li>Build features end to end with C#, ASP.NET Core (MVC, Razor,
+            Web API), Entity Framework Core, SQL Server and TypeScript
+          </li>
+          <li>Deploy to Azure and write automated tests with NUnit, Karma
+            and Selenium, using Azure DevOps for source control and pipelines
+          </li>
+        </ul>
         <p>Mobile App Dev | June 2022 - August 2023</p>
         <ul className="list-disc pl-6">
           <li>
@@ -89,7 +107,7 @@ const TAB_DATA = [
         <li>
           IBM Full Stack Software Developer (7 of 14 courses)</li>
         <li>
-          IBM Full Stack Software Developer (6 or 12 courses)</li>
+          IBM Full Stack Software Developer (6 of 12 courses)</li>
       </ul>
     ),
   },
@@ -112,7 +130,7 @@ const AboutSection = () => {
         <div className="mt-4 md:mt-0 text-left flex flex-col h-full">
           <h2 className="text-4xl font-bold text-white mb-4">About Me</h2>
           <p className="text-base lg:text-lg">
-            I am a full stack developer passionate about crafting interactive mobile apps and engineering AI. With skills in Flutter, Dart, React, JavaScript, and Java, I blend strong academic foundations with hands-on experience. I love learning and collaborating to build innovative, user-friendly solutions. My goal is to push the boundaries of software development and make a real impact.
+            I am a full stack .NET developer at The Genesis Group, working on eBONDS, a paperless bail bond platform for jails and bond agents, with C#, ASP.NET Core and TypeScript. Before that, I built mobile apps with Flutter and Firebase, including an app for a UT Tyler research study, and web apps with React, Next.js and AI features. I love learning and collaborating to build reliable, user-friendly software.
           </p>
           <div className="flex flex-row justify-start mt-8">
             <TabButton

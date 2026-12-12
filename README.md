@@ -2,7 +2,7 @@
 
 My personal portfolio site: about me, experience, projects and a contact form.
 
-**Live site:** https://portfolio-haru235s-projects.vercel.app
+**Live site:** https://www.harusakai.com
 
 ## Tech stack
 
